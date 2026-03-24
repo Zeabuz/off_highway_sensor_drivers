@@ -26,6 +26,7 @@ find_package(diagnostic_updater REQUIRED)
 find_package(off_highway_premium_radar_msgs REQUIRED)
 find_package(sensor_msgs REQUIRED)
 find_package(std_msgs REQUIRED)
+find_package(udp_msgs REQUIRED)
 
 # Library
 add_library(${PROJECT_NAME} SHARED
